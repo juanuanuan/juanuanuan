@@ -67,7 +67,3 @@ A packet sniffer written in C using libpcap.
 - [Repository](https://github.com/juanuanuan/sniff)
 
 ---
-<a href="https://github.com/juanuanuan">
-  <img align="top" height="170" src="https://streak-stats.demolab.com/?user=juanuanuan&theme=dark&hide_border=true" />
-  <img align="top" height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-lang?username=juanuanuan&theme=github_dark" />
-</a>
